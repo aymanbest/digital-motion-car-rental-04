@@ -1,11 +1,5 @@
 <!doctype html>
-<!--
-  Free website template by 8B: https://8b.com/templates/two-buckets/
-  Source: https://github.com/8bsite/car-wash-website-template
-  MIT License (code) https://8b.com/ · Photos: Unsplash License, see CREDITS.md · Fonts: Google Fonts (OFL)
-  One HTML file, no build step. Notes for people and AI agents: README.md and AGENTS.md.
-  Scroll motion: CSS scroll-driven animations and an inline script, no libraries. A GSAP build of this page: index.gsap.html.
--->
+
 <html lang="en">
 <head>
     <!-- Digital Motion demonstration website -->
@@ -19,11 +13,10 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Two Buckets — Hand Car Wash &amp; Valeting in Sheffield · Demo by Digital Motion</title>
 <meta name="description" content="Two-bucket hand car washes, interior valets and paint protection at our covered bay in Kelham Island, Sheffield. Same-day slots most weekdays.">
-<meta name="generator" content="8B Templates">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Two Buckets — Hand Car Wash &amp; Valeting in Sheffield">
 <meta property="og:description" content="Two-bucket hand car washes, interior valets and paint protection at our covered bay in Kelham Island, Sheffield. Same-day slots most weekdays.">
-<meta property="og:image" content="https://your-domain.example/preview.png" data-8b-placeholder="og-image">
+<meta property="og:image" content="https://your-domain.example/preview.png" data-site-placeholder="og-image">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="preload" href="https://fonts.gstatic.com/s/instrumentsans/v4/pximypc9vsFDm051Uf6KVwgkfoSxQ0GsQv8ToedPiefr-yp2JGEJOH9npSQi_jfykyw.woff2" as="font" type="font/woff2" crossorigin>
@@ -88,10 +81,10 @@
   unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
 }
 </style>
-<style data-8b-part="layers">
+<style data-site-part="layers">
 @layer tokens, base, atoms, layout, sections, scenes;
 </style>
-<style data-8b-part="tokens">
+<style data-site-part="tokens">
 @layer tokens {
 :root {
   --color-1: #3b20f0;
@@ -112,7 +105,7 @@
 }
 }
 </style>
-<style data-8b-part="base">
+<style data-site-part="base">
 @layer base {
 *, *::before, *::after { box-sizing: border-box; }
 html { -webkit-text-size-adjust: 100%; }
@@ -130,12 +123,12 @@ button, input, select, textarea { font: inherit; color: inherit; }
 .sr-only { position: absolute; width: 1px; height: 1px; margin: -1px; padding: 0; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }
 }
 </style>
-<style data-8b-part="8b-style">
+<style data-site-part="8b-style">
 @property --i { syntax: '<number>'; inherits: true; initial-value: 0; }
 @property --n { syntax: '<number>'; inherits: true; initial-value: 0; }
-@layer base { [data-8b-items] > * { --i: calc(sibling-index() - 1); --n: sibling-count(); } }
+@layer base { [data-site-items] > * { --i: calc(sibling-index() - 1); --n: sibling-count(); } }
 </style>
-<style data-8b-part="system">
+<style data-site-part="system">
 @layer atoms {
 .m-text { font-family: var(--font-2); font-size: 1.0625rem; font-weight: 400; line-height: 1.6; letter-spacing: 0; text-transform: none; font-style: normal; }
 .m-text-2 { font-family: var(--font-1); font-size: clamp(2.75rem, 6.6vw, 6.25rem); font-weight: 700; font-stretch: 75%; line-height: .93; letter-spacing: -.01em; text-transform: none; font-style: normal; }
@@ -181,19 +174,19 @@ button, input, select, textarea { font: inherit; color: inherit; }
 textarea.m-field__control { resize: vertical; min-height: 96px; }
 }
 </style>
-<style data-8b-part="layout">
+<style data-site-part="layout">
 @layer layout {
 .l-wrap { width: min(1240px, 100% - 2 * var(--space-1)); margin-inline: auto; }
 .l-foam { position: relative; }
 .l-foam::before { content: ""; position: absolute; left: 0; right: 0; top: -58px; height: 60px; pointer-events: none; background: radial-gradient(circle at 50% 100%, var(--l-foam) 0 44px, transparent 45px) 0 100% / 110px 58px repeat-x, radial-gradient(circle at 50% 100%, var(--l-foam) 0 28px, transparent 29px) 55px 100% / 110px 40px repeat-x; }
 }
 </style>
-<style data-8b-part="section:top">
+<style data-site-part="section:top">
 @layer sections {
 #top { position: fixed; z-index: 50; top: 0; left: 0; right: 0; pointer-events: none; }
 #top .nav__wrap { width: min(1000px, 100% - 2 * var(--space-1)); margin: 14px auto 0; }
 #top .nav__bar { pointer-events: auto; display: grid; grid-template-columns: 1fr auto 1fr; align-items: center; gap: 12px; padding: 7px; border: 2px solid color-mix(in oklab, var(--color-2) 60%, var(--color-5)); border-radius: 20px; background: var(--color-2); box-shadow: var(--shadow-1); transition: transform .5s cubic-bezier(.3, 1.2, .5, 1); }
-:root #top:where(#top[data-8b-hidden]) .nav__bar { transform: translateY(calc(-100% - 64px)); }
+:root #top:where(#top[data-site-hidden]) .nav__bar { transform: translateY(calc(-100% - 64px)); }
 #top .nav__logo { display: inline-flex; align-items: center; gap: 8px; color: var(--color-1); text-decoration: none; font-family: var(--font-1); font-size: 1.875rem; font-weight: 700; font-stretch: 75%; font-style: italic; line-height: 1; letter-spacing: -.01em; }
 #top .nav__logo svg { width: 24px; height: 24px; fill: currentColor; }
 #top .nav__actions { justify-self: end; display: flex; gap: 8px; }
@@ -225,7 +218,7 @@ textarea.m-field__control { resize: vertical; min-height: 96px; }
 }
 @layer base { #top :where(#menu[popover]) { position: static; inset: auto; margin: 0; border: 0; padding: 0; width: auto; height: auto; max-width: none; max-height: none; overflow: visible; color: inherit; background-color: transparent; } }
 </style>
-<style data-8b-part="section:wash">
+<style data-site-part="section:wash">
 @layer sections {
 #wash { position: relative; overflow-x: clip; background: var(--color-2); }
 #wash .wash__one { position: relative; z-index: 1; display: flex; flex-direction: column; min-height: max(100svh, 640px); padding-top: clamp(100px, 14svh, 124px); background: var(--color-1); color: var(--color-2); }
@@ -301,7 +294,7 @@ textarea.m-field__control { resize: vertical; min-height: 96px; }
 }
 </style>
 
-<style data-8b-part="section:method">
+<style data-site-part="section:method">
 @layer sections {
 #method { padding: var(--space-2) 0; background: var(--color-2); }
 #method .method__intro { display: grid; gap: 18px; max-width: 640px; margin-bottom: clamp(40px, 6vw, 88px); }
@@ -326,7 +319,7 @@ textarea.m-field__control { resize: vertical; min-height: 96px; }
 }
 }
 </style>
-<style data-8b-part="section:prices">
+<style data-site-part="section:prices">
 @layer sections {
 #prices { --l-foam: var(--color-1); padding: var(--space-2) 0; background: var(--color-1); color: var(--color-2); }
 #prices .prices__head { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: end; gap: 24px 48px; margin-bottom: clamp(32px, 5vw, 64px); }
@@ -361,7 +354,7 @@ textarea.m-field__control { resize: vertical; min-height: 96px; }
 }
 }
 </style>
-<style data-8b-part="section:inside">
+<style data-site-part="section:inside">
 @layer sections {
 #inside { --l-foam: var(--color-2); padding: var(--space-2) 0; background: var(--color-2); }
 #inside .inside__stage { display: grid; gap: clamp(32px, 5vw, 64px); width: min(1240px, 100% - 2 * var(--space-1)); margin-inline: auto; }
@@ -375,7 +368,7 @@ textarea.m-field__control { resize: vertical; min-height: 96px; }
 #inside .inside__card p { color: var(--color-7); max-width: 34ch; }
 }
 </style>
-<style data-8b-part="section:protect">
+<style data-site-part="section:protect">
 @layer sections {
 #protect { --l-foam: var(--color-1); overflow-x: clip; padding: var(--space-2) 0; background: var(--color-1); color: var(--color-2); }
 #protect :focus-visible { outline-color: var(--color-4); }
@@ -399,7 +392,7 @@ textarea.m-field__control { resize: vertical; min-height: 96px; }
 }
 }
 </style>
-<style data-8b-part="section:crew">
+<style data-site-part="section:crew">
 @layer sections {
 #crew { --l-foam: var(--color-2); padding: var(--space-2) 0; background: var(--color-2); }
 #crew .crew__head { display: grid; gap: 16px; max-width: 620px; margin-bottom: clamp(40px, 6vw, 80px); }
@@ -418,7 +411,7 @@ textarea.m-field__control { resize: vertical; min-height: 96px; }
 }
 }
 </style>
-<style data-8b-part="section:reviews">
+<style data-site-part="section:reviews">
 @layer sections {
 #reviews { --l-foam: var(--color-1); padding: var(--space-2) 0; background: var(--color-1); color: var(--color-2); overflow-x: clip; }
 #reviews :focus-visible { outline-color: var(--color-4); }
@@ -434,7 +427,7 @@ textarea.m-field__control { resize: vertical; min-height: 96px; }
 #reviews .reviews__row:last-child .reviews__card:nth-child(odd), #reviews .reviews__row:first-child .reviews__card:nth-child(even) { background: var(--color-4); }
 }
 </style>
-<style data-8b-part="section:club">
+<style data-site-part="section:club">
 @layer sections {
 #club { --l-foam: var(--color-2); position: relative; padding: var(--space-2) 0; background: var(--color-2); }
 #club .club__ground { position: absolute; inset: 0; overflow: hidden; pointer-events: none; }
@@ -448,7 +441,7 @@ textarea.m-field__control { resize: vertical; min-height: 96px; }
 #club .club__actions { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; }
 }
 </style>
-<style data-8b-part="section:faq">
+<style data-site-part="section:faq">
 @layer sections {
 #faq { --l-foam: var(--color-2); padding: var(--space-2) 0; background: var(--color-2); }
 #faq .faq__inner { display: grid; grid-template-columns: minmax(0, 4fr) minmax(0, 7fr); gap: clamp(32px, 6vw, 96px); align-items: start; }
@@ -469,7 +462,7 @@ textarea.m-field__control { resize: vertical; min-height: 96px; }
 }
 }
 </style>
-<style data-8b-part="section:book">
+<style data-site-part="section:book">
 @layer sections {
 #book { --l-foam: var(--color-1); position: relative; overflow-x: clip; padding: var(--space-2) 0; background: var(--color-1); color: var(--color-2); }
 #book .book__info :focus-visible { outline-color: var(--color-4); }
@@ -495,7 +488,7 @@ textarea.m-field__control { resize: vertical; min-height: 96px; }
 @media (max-width: 420px) { #book .book__facts { grid-template-columns: 1fr; } }
 }
 </style>
-<style data-8b-part="section:footer">
+<style data-site-part="section:footer">
 @layer sections {
 #footer { --l-foam: var(--color-3); padding: clamp(72px, 9vw, 120px) 0 36px; background: var(--color-3); color: var(--color-2); }
 #footer :focus-visible { outline-color: var(--color-4); }
@@ -511,23 +504,23 @@ textarea.m-field__control { resize: vertical; min-height: 96px; }
 @media (max-width: 860px) { #footer .footer__inner { grid-template-columns: repeat(2, minmax(0, 1fr)); } #footer .footer__brand { grid-column: 1 / -1; } }
 }
 </style>
-<style data-8b-part="motion" media="(prefers-reduced-motion: no-preference) and (scripting: enabled)">
+<style data-site-part="motion" media="(prefers-reduced-motion: no-preference) and (scripting: enabled)">
 @property --motion-sheen-delay { syntax: '<time>'; inherits: true; initial-value: 0s; }
 @supports (animation-timeline: view()) and (order: sibling-index()) {
 @layer scenes {
-[data-8b-motion~="mark"] { display: block; position: absolute; inset-inline-start: 0; width: 0; height: 0; pointer-events: none; }
-/* lather and sheen: a group of sibling bindings plays together once the first of them (in source order) is past its line (data-8b-enter, 90% in this page), each one .09s after the sibling before it */
+[data-site-motion~="mark"] { display: block; position: absolute; inset-inline-start: 0; width: 0; height: 0; pointer-events: none; }
+/* lather and sheen: a group of sibling bindings plays together once the first of them (in source order) is past its line (data-site-enter, 90% in this page), each one .09s after the sibling before it */
 @keyframes motion-lather { from { translate: 0 14%; scale: 1.03 .82; opacity: 0; } to { translate: 0 0; scale: 1 1; opacity: 1; } }
 @keyframes motion-sheen { from { transform: translateX(-130%); } to { transform: translateX(130%); } }
-[data-8b-motion~="lather"] { translate: 0 14%; scale: 1.03 .82; opacity: 0; transform-origin: 50% 100%; }
-:has(> [data-8b-motion~="lather"].is-in:not([data-8b-motion~="lather"] ~ *)) > [data-8b-motion~="lather"] { animation: motion-lather .9s linear(0, 0.1794 2.33%, 0.5975 7.33%, 0.7699 9.67%, 0.9136 12%, 1.0108 14%, 1.0938 16.33%, 1.146 18.67%, 1.1737 21.33%, 1.1732 24.33%, 1.1359 28.67%, 1.0229 38.33%, 0.984 44.33%, 0.974 51.33%, 1.0033 74%, 1) calc((sibling-index() - 1) * .09s) both; }
-[data-8b-motion~="sheen"] { --motion-sheen-delay: calc((sibling-index() - 1) * .09s); }
-[data-8b-motion~="sheen"] .sheen { transform: translateX(-130%); }
-:has(> [data-8b-motion~="sheen"].is-in:not([data-8b-motion~="sheen"] ~ *)) > [data-8b-motion~="sheen"] .sheen { animation: motion-sheen 1.3s cubic-bezier(.455, .03, .515, .955) var(--motion-sheen-delay) both; }
+[data-site-motion~="lather"] { translate: 0 14%; scale: 1.03 .82; opacity: 0; transform-origin: 50% 100%; }
+:has(> [data-site-motion~="lather"].is-in:not([data-site-motion~="lather"] ~ *)) > [data-site-motion~="lather"] { animation: motion-lather .9s linear(0, 0.1794 2.33%, 0.5975 7.33%, 0.7699 9.67%, 0.9136 12%, 1.0108 14%, 1.0938 16.33%, 1.146 18.67%, 1.1737 21.33%, 1.1732 24.33%, 1.1359 28.67%, 1.0229 38.33%, 0.984 44.33%, 0.974 51.33%, 1.0033 74%, 1) calc((sibling-index() - 1) * .09s) both; }
+[data-site-motion~="sheen"] { --motion-sheen-delay: calc((sibling-index() - 1) * .09s); }
+[data-site-motion~="sheen"] .sheen { transform: translateX(-130%); }
+:has(> [data-site-motion~="sheen"].is-in:not([data-site-motion~="sheen"] ~ *)) > [data-site-motion~="sheen"] .sheen { animation: motion-sheen 1.3s cubic-bezier(.455, .03, .515, .955) var(--motion-sheen-delay) both; }
 }
 }
 </style>
-<style data-8b-part="scene:method" media="(prefers-reduced-motion: no-preference) and (scripting: enabled)">
+<style data-site-part="scene:method" media="(prefers-reduced-motion: no-preference) and (scripting: enabled)">
 @supports (animation-timeline: view()) and (order: sibling-index()) {
 @layer scenes {
   #method .method__step:not(:is(:has(> .method-mark-1):has(> .method-mark-1.is-in):not(:has(> .method-mark-2.is-in)), :has(> .method-mark-3):has(> .method-mark-3.is-in):not(:has(> .method-mark-4.is-in)), :has(> .method-mark-5):has(> .method-mark-5.is-in):not(:has(> .method-mark-6.is-in)), :has(> .method-mark-7):has(> .method-mark-7.is-in):not(:has(> .method-mark-8.is-in)), :has(> .method-mark-9):has(> .method-mark-9.is-in):not(:has(> .method-mark-10.is-in)))) { opacity: .38; }
@@ -558,7 +551,7 @@ textarea.m-field__control { resize: vertical; min-height: 96px; }
 }
 }
 </style>
-<style data-8b-part="scene:inside" media="(prefers-reduced-motion: no-preference) and (scripting: enabled)">
+<style data-site-part="scene:inside" media="(prefers-reduced-motion: no-preference) and (scripting: enabled)">
 @supports (animation-timeline: view()) and (order: sibling-index()) {
 @layer scenes {
   #inside { height: calc(100svh + var(--track-run, 0px)); padding: 0; }
@@ -577,7 +570,7 @@ textarea.m-field__control { resize: vertical; min-height: 96px; }
 }
 }
 @layer scenes {
-/* the run is the track's width past the rail's (8b.js boxes, measured with this scene's layout); the track travels it on the section's own view timeline, from top-top to bottom-bottom */
+/* the run is the track's width past the rail's (the page script boxes, measured with this scene's layout); the track travels it on the section's own view timeline, from top-top to bottom-bottom */
 #inside { --track-run: max(0px, var(--inside-track-w, 0px) - var(--inside-rail-cw, 0px)); view-timeline: --inside-t1 block; }
 #inside .inside__rail { container-type: inline-size; }
 #inside .inside__track { animation: inside-track auto linear both; animation-timeline: --inside-t1; animation-range: cover 100vh cover calc(100% - 100vh); }
@@ -585,7 +578,7 @@ textarea.m-field__control { resize: vertical; min-height: 96px; }
 }
 }
 </style>
-<style data-8b-part="scene:protect" media="(prefers-reduced-motion: no-preference) and (scripting: enabled)">
+<style data-site-part="scene:protect" media="(prefers-reduced-motion: no-preference) and (scripting: enabled)">
 @supports (animation-timeline: view()) and (order: sibling-index()) {
 @layer scenes {
 html { --ease-power1-inout: linear(0, 0.0019 3.1%, 0.0077 6.2%, 0.0173 9.3%, 0.0313 12.5%, 0.0487 15.6%, 0.0699 18.7%, 0.095 21.8%, 0.125 25%, 0.1602 28.3%, 0.201 31.7%, 0.2464 35.1%, 0.2964 38.5%, 0.3478 41.7%, 0.4032 44.9%, 0.4551 47.7%, 0.5713 53.7%, 0.6163 56.2%, 0.6589 58.7%, 0.7066 61.7%, 0.7508 64.7%, 0.7913 67.7%, 0.8295 70.8%, 0.8689 74.4%, 0.9041 78.1%, 0.933 81.7%, 0.9574 85.4%, 0.9758 89%, 0.9893 92.7%, 0.9973 96.3%, 1); }
@@ -619,7 +612,7 @@ html { --ease-power1-inout: linear(0, 0.0019 3.1%, 0.0077 6.2%, 0.0173 9.3%, 0.0
 }
 }
 </style>
-<style data-8b-part="scene:reviews" media="(prefers-reduced-motion: no-preference) and (scripting: enabled)">
+<style data-site-part="scene:reviews" media="(prefers-reduced-motion: no-preference) and (scripting: enabled)">
 @supports (animation-timeline: view()) and (order: sibling-index()) {
 @layer scenes {
   #reviews .reviews__rows { width: 100%; }
@@ -636,7 +629,7 @@ html { --ease-power1-inout: linear(0, 0.0019 3.1%, 0.0077 6.2%, 0.0173 9.3%, 0.0
 }
 }
 </style>
-<style data-8b-part="scene:club" media="(prefers-reduced-motion: no-preference) and (scripting: enabled)">
+<style data-site-part="scene:club" media="(prefers-reduced-motion: no-preference) and (scripting: enabled)">
 @supports (animation-timeline: view()) and (order: sibling-index()) {
 @layer scenes {
 #club { view-timeline: --club-t1 block; view-timeline-inset: 0; }
@@ -655,7 +648,7 @@ html { --ease-power1-inout: linear(0, 0.0019 3.1%, 0.0077 6.2%, 0.0173 9.3%, 0.0
 }
 }
 </style>
-<style data-8b-part="scene:book" media="(prefers-reduced-motion: no-preference) and (scripting: enabled)">
+<style data-site-part="scene:book" media="(prefers-reduced-motion: no-preference) and (scripting: enabled)">
 @supports (animation-timeline: view()) and (order: sibling-index()) {
 @layer scenes {
 #book { view-timeline: --book-t1 block; view-timeline-inset: 0; }
@@ -673,14 +666,14 @@ html { --ease-power1-inout: linear(0, 0.0019 3.1%, 0.0077 6.2%, 0.0173 9.3%, 0.0
 }
 }
 </style>
-<style data-8b-part="scene:top" media="(prefers-reduced-motion: no-preference) and (scripting: enabled)">
+<style data-site-part="scene:top" media="(prefers-reduced-motion: no-preference) and (scripting: enabled)">
 @supports (animation-timeline: view()) and (order: sibling-index()) {
 @layer sections {
   #top .nav__wrap { animation: nav-in .7s cubic-bezier(.2, .9, .3, 1) backwards; }
 }
 }
 </style>
-<style data-8b-part="scene:wash" media="(prefers-reduced-motion: no-preference) and (scripting: enabled)">
+<style data-site-part="scene:wash" media="(prefers-reduced-motion: no-preference) and (scripting: enabled)">
 @supports (animation-timeline: view()) and (order: sibling-index()) {
 @layer sections {
   #wash .wash__rating, #wash .wash__title .ln, #wash .wash__lede { animation: wash-rise .8s cubic-bezier(.2, .9, .3, 1) backwards; }
@@ -709,14 +702,14 @@ html { --ease-power1-inout: linear(0, 0.0019 3.1%, 0.0077 6.2%, 0.0173 9.3%, 0.0
 </head>
 <body>
 <!-- navigation: floating pill bar with a menu button, the wordmark, a booking button and a call button; full-screen menu with nine links (animation: scene:top) -->
-<header id="top" data-8b-section="navigation" data-8b-bar="hide" data-8b-bar-after="112px">
+<header id="top" data-site-section="navigation" data-site-bar="hide" data-site-bar-after="112px">
   <div class="nav__wrap">
     <div class="nav__bar">
       <button class="m-icon-btn nav__open" type="button" aria-label="Open menu" popovertarget="menu"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 7h14M5 12h9M5 17h12"/></svg></button>
       <a class="nav__logo" href="#wash"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0C13 7 17 11 24 12C17 13 13 17 12 24C11 17 7 13 0 12C7 11 11 7 12 0Z"/></svg><span>Two Buckets</span></a>
       <div class="nav__actions">
         <a class="m-btn nav__book" href="#book"><span class="m-btn__label">Book a wash</span><svg class="m-btn__icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"/></svg></a>
-        <a data-8b-placeholder="phone" class="m-btn-3 nav__call" href="tel:+441140000000"><span class="m-btn__square" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg></span><span class="m-btn__label">Call the bay</span></a>
+        <a data-site-placeholder="phone" class="m-btn-3 nav__call" href="tel:+441140000000"><span class="m-btn__square" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg></span><span class="m-btn__label">Call the bay</span></a>
       </div>
     </div>
   </div>
@@ -726,7 +719,7 @@ html { --ease-power1-inout: linear(0, 0.0019 3.1%, 0.0077 6.2%, 0.0173 9.3%, 0.0
       <button class="m-icon-btn menu__close" type="button" aria-label="Close menu" popovertarget="menu" popovertargetaction="hide" autofocus><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
     </div>
     <nav aria-label="Sections">
-      <ul class="menu__list" data-8b-items>
+      <ul class="menu__list" data-site-items>
         <li><a href="#method">How we wash</a></li>
         <li><a href="#prices">Wash menu</a></li>
         <li><a href="#inside">Interiors</a></li>
@@ -743,7 +736,7 @@ html { --ease-power1-inout: linear(0, 0.0019 3.1%, 0.0077 6.2%, 0.0173 9.3%, 0.0
 </header>
 <main>
 <!-- opening: one screen: the h1 with a short paragraph and two actions on the left, a tall rounded photo of a snow-foamed car on the right (animation: scene:wash) -->
-<section id="wash" data-8b-section="opening" aria-labelledby="wash-title">
+<section id="wash" data-site-section="opening" aria-labelledby="wash-title">
   
   <div class="wash__two">
     <div class="wash__statement">
@@ -755,7 +748,7 @@ html { --ease-power1-inout: linear(0, 0.0019 3.1%, 0.0077 6.2%, 0.0173 9.3%, 0.0
   </div>
 </section>
 <!-- method: five wash steps with timings, next to a held window where each step's photo rises over the last (animation: scene:method) -->
-<section id="method" data-8b-section="method" aria-labelledby="method-title">
+<section id="method" data-site-section="method" aria-labelledby="method-title">
   <div class="l-wrap">
     <div class="method__intro">
       <h2 class="m-text-3" id="method-title">How a wash goes</h2>
@@ -763,7 +756,7 @@ html { --ease-power1-inout: linear(0, 0.0019 3.1%, 0.0077 6.2%, 0.0173 9.3%, 0.0
     </div>
     <div class="method__body">
       <div class="method__window">
-        <div class="method__frames" data-8b-items data-8b-fixed="5">
+        <div class="method__frames" data-site-items data-site-fixed="5">
           <figure class="method__frame m-frame"><img src="https://images.unsplash.com/photo-1694025893767-9a212606fbc5?ixid=M3w0Mzc5fDB8MXxzZWFyY2h8OXx8aGFuZCUyMGNhciUyMHdhc2glMjBmb2FtfGVufDF8MHx8fDE3OTE1NzAzNTF8MA&amp;ixlib=rb-4.1.0&amp;auto=format&amp;fit=crop&amp;w=820&amp;q=60" alt="The front of a car dripping with snow foam in the bay" width="1600" height="1065" loading="lazy"></figure>
           <figure class="method__frame m-frame"><img src="https://images.unsplash.com/photo-1736805439939-ed0405d04213?ixid=M3w0Mzc5fDB8MXxzZWFyY2h8N3x8Y2FyJTIwd2hlZWwlMjBjbGVhbmluZyUyMGJydXNofGVufDF8MXx8fDE3OTE1NzA1MTB8MA&amp;ixlib=rb-4.1.0&amp;auto=format&amp;fit=crop&amp;w=570&amp;q=60" alt="A gloved hand scrubbing a wheel with a soft brush" width="1067" height="1600" loading="lazy"></figure>
           <figure class="method__frame m-frame"><img src="https://images.unsplash.com/photo-1781890381002-8cdb499b406a?ixid=M3w0Mzc5fDB8MXxzZWFyY2h8Mnx8c25vdyUyMGZvYW0lMjBjYXJ8ZW58MXwxfHx8MTc5MTU3MDM3NHww&amp;ixlib=rb-4.1.0&amp;auto=format&amp;fit=crop&amp;w=570&amp;q=60" alt="A wash mitt full of suds moving across dark paint" width="1067" height="1600" loading="lazy"></figure>
@@ -771,21 +764,21 @@ html { --ease-power1-inout: linear(0, 0.0019 3.1%, 0.0077 6.2%, 0.0173 9.3%, 0.0
           <figure class="method__frame m-frame"><img src="https://images.unsplash.com/photo-1587742379711-0083b22a7ba1?ixid=M3w0Mzc5fDB8MXxzZWFyY2h8M3x8ZHJ5aW5nJTIwY2FyJTIwbWljcm9maWJlciUyMHRvd2VsfGVufDF8MXx8fDE3OTE1NzA1MTJ8MA&amp;ixlib=rb-4.1.0&amp;auto=format&amp;fit=crop&amp;w=570&amp;q=60" alt="A gloved hand drying a panel with a green towel" width="1188" height="1600" loading="lazy"></figure>
         </div>
       </div>
-      <ol class="method__steps" data-8b-items data-8b-fixed="5">
-        <li class="method__step"><h3 class="m-text-5">Pre-rinse and snow foam</h3><p class="m-text">We rinse loose grit off from the roof down, then cover the car in thick snow foam and let it dwell for five minutes to lift the dirt before anything touches the paint.</p><span class="m-badge">10 minutes</span><span class="mark method-mark-1" data-8b-motion="mark" data-8b-enter="62% toggle" style="top: 0%" aria-hidden="true" hidden></span><span class="mark method-mark-2" data-8b-motion="mark" data-8b-enter="62% toggle" style="top: 100%" aria-hidden="true" hidden></span></li>
-        <li class="method__step"><h3 class="m-text-5">Wheels and arches first</h3><p class="m-text">Wheels get their own bucket, brushes and mitts, so brake dust never meets your paintwork. Arches are flushed out and tyres scrubbed.</p><span class="m-badge">8 minutes</span><span class="mark method-mark-3" data-8b-motion="mark" data-8b-enter="62% toggle" style="top: 0%" aria-hidden="true" hidden></span><span class="mark method-mark-4" data-8b-motion="mark" data-8b-enter="62% toggle" style="top: 100%" aria-hidden="true" hidden></span></li>
-        <li class="method__step"><h3 class="m-text-5">Two-bucket contact wash</h3><p class="m-text">A lambswool mitt, one panel at a time, roof to sills. After every panel the mitt is rinsed in clean water before it goes back into the shampoo.</p><span class="m-badge">12 minutes</span><span class="mark method-mark-5" data-8b-motion="mark" data-8b-enter="62% toggle" style="top: 0%" aria-hidden="true" hidden></span><span class="mark method-mark-6" data-8b-motion="mark" data-8b-enter="62% toggle" style="top: 100%" aria-hidden="true" hidden></span></li>
-        <li class="method__step"><h3 class="m-text-5">Rinse, top down</h3><p class="m-text">A low-pressure flood rinse sheets the water off glass and panels and carries the last of the suds out of shuts, badges and mirrors.</p><span class="m-badge">4 minutes</span><span class="mark method-mark-7" data-8b-motion="mark" data-8b-enter="62% toggle" style="top: 0%" aria-hidden="true" hidden></span><span class="mark method-mark-8" data-8b-motion="mark" data-8b-enter="62% toggle" style="top: 100%" aria-hidden="true" hidden></span></li>
-        <li class="method__step"><h3 class="m-text-5">Dried by hand</h3><p class="m-text">Twisted-loop towels for the panels and warm air for grilles, badges and mirrors, so nothing drips or spots on the way home.</p><span class="m-badge">6 minutes</span><span class="mark method-mark-9" data-8b-motion="mark" data-8b-enter="62% toggle" style="top: 0%" aria-hidden="true" hidden></span><span class="mark method-mark-10" data-8b-motion="mark" data-8b-enter="62% toggle" style="top: 100%" aria-hidden="true" hidden></span></li>
+      <ol class="method__steps" data-site-items data-site-fixed="5">
+        <li class="method__step"><h3 class="m-text-5">Pre-rinse and snow foam</h3><p class="m-text">We rinse loose grit off from the roof down, then cover the car in thick snow foam and let it dwell for five minutes to lift the dirt before anything touches the paint.</p><span class="m-badge">10 minutes</span><span class="mark method-mark-1" data-site-motion="mark" data-site-enter="62% toggle" style="top: 0%" aria-hidden="true" hidden></span><span class="mark method-mark-2" data-site-motion="mark" data-site-enter="62% toggle" style="top: 100%" aria-hidden="true" hidden></span></li>
+        <li class="method__step"><h3 class="m-text-5">Wheels and arches first</h3><p class="m-text">Wheels get their own bucket, brushes and mitts, so brake dust never meets your paintwork. Arches are flushed out and tyres scrubbed.</p><span class="m-badge">8 minutes</span><span class="mark method-mark-3" data-site-motion="mark" data-site-enter="62% toggle" style="top: 0%" aria-hidden="true" hidden></span><span class="mark method-mark-4" data-site-motion="mark" data-site-enter="62% toggle" style="top: 100%" aria-hidden="true" hidden></span></li>
+        <li class="method__step"><h3 class="m-text-5">Two-bucket contact wash</h3><p class="m-text">A lambswool mitt, one panel at a time, roof to sills. After every panel the mitt is rinsed in clean water before it goes back into the shampoo.</p><span class="m-badge">12 minutes</span><span class="mark method-mark-5" data-site-motion="mark" data-site-enter="62% toggle" style="top: 0%" aria-hidden="true" hidden></span><span class="mark method-mark-6" data-site-motion="mark" data-site-enter="62% toggle" style="top: 100%" aria-hidden="true" hidden></span></li>
+        <li class="method__step"><h3 class="m-text-5">Rinse, top down</h3><p class="m-text">A low-pressure flood rinse sheets the water off glass and panels and carries the last of the suds out of shuts, badges and mirrors.</p><span class="m-badge">4 minutes</span><span class="mark method-mark-7" data-site-motion="mark" data-site-enter="62% toggle" style="top: 0%" aria-hidden="true" hidden></span><span class="mark method-mark-8" data-site-motion="mark" data-site-enter="62% toggle" style="top: 100%" aria-hidden="true" hidden></span></li>
+        <li class="method__step"><h3 class="m-text-5">Dried by hand</h3><p class="m-text">Twisted-loop towels for the panels and warm air for grilles, badges and mirrors, so nothing drips or spots on the way home.</p><span class="m-badge">6 minutes</span><span class="mark method-mark-9" data-site-motion="mark" data-site-enter="62% toggle" style="top: 0%" aria-hidden="true" hidden></span><span class="mark method-mark-10" data-site-motion="mark" data-site-enter="62% toggle" style="top: 100%" aria-hidden="true" hidden></span></li>
       </ol>
     </div>
   </div>
 </section>
 <!-- prices: violet price board of six services whose prices change with a vehicle size switch -->
-<section id="prices" class="l-foam" data-8b-section="prices" aria-labelledby="prices-title">
+<section id="prices" class="l-foam" data-site-section="prices" aria-labelledby="prices-title">
   <div class="l-wrap">
     <div class="prices__head">
-      <div data-8b-motion="lather" data-8b-enter="90%">
+      <div data-site-motion="lather" data-site-enter="90%">
         <h2 class="m-text-3" id="prices-title">The wash menu</h2>
         <p class="m-text-6">Priced by the size of the vehicle. Pick yours and the whole board changes.</p>
       </div>
@@ -796,27 +789,27 @@ html { --ease-power1-inout: linear(0, 0.0019 3.1%, 0.0077 6.2%, 0.0173 9.3%, 0.0
         <label><input type="radio" name="size" value="large"><span>SUV &amp; van</span></label>
       </fieldset>
     </div>
-    <ul class="prices__board" data-8b-items>
-      <li class="prices__row" data-8b-motion="lather" data-8b-enter="90%"><h3 class="m-text-5">Hand wash</h3><p class="m-text">Snow foam, the two-bucket wash, wheels and tyres, dried by hand.</p><span class="m-badge">40 min</span><data class="prices__price" value="22" data-small="£18" data-family="£22" data-large="£28">£22</data></li>
-      <li class="prices__row" data-8b-motion="lather" data-8b-enter="90%"><h3 class="m-text-5">Wash &amp; vac</h3><p class="m-text">The hand wash, plus a full vacuum, inside glass and a wipe of the dash.</p><span class="m-badge">1 hour</span><data class="prices__price" value="34" data-small="£28" data-family="£34" data-large="£42">£34</data></li>
-      <li class="prices__row" data-8b-motion="lather" data-8b-enter="90%"><h3 class="m-text-5">Mini valet</h3><p class="m-text">Wash &amp; vac, plus door shuts, dressed trims, tyre shine and shampooed mats.</p><span class="m-badge">1½ hours</span><data class="prices__price" value="55" data-small="£45" data-family="£55" data-large="£65">£55</data></li>
-      <li class="prices__row" data-8b-motion="lather" data-8b-enter="90%"><h3 class="m-text-5">Full valet</h3><p class="m-text">Inside and out: seats shampooed or leather fed, headlining cleaned, vents steamed.</p><span class="m-badge">4–5 hours</span><data class="prices__price" value="130" data-small="£110" data-family="£130" data-large="£155">£130</data></li>
-      <li class="prices__row" data-8b-motion="lather" data-8b-enter="90%"><h3 class="m-text-5">Pet hair removal</h3><p class="m-text">Added to any valet: rubber brushes and a slow vacuum through every seat and boot liner.</p><span class="m-badge">+30 min</span><data class="prices__price" value="20" data-small="£15" data-family="£20" data-large="£25">£20</data></li>
-      <li class="prices__row" data-8b-motion="lather" data-8b-enter="90%"><h3 class="m-text-5">Engine bay</h3><p class="m-text">Covered electrics, a gentle degrease, a careful rinse and a dressing for the plastics.</p><span class="m-badge">45 min</span><data class="prices__price" value="30" data-small="£25" data-family="£30" data-large="£35">£30</data></li>
+    <ul class="prices__board" data-site-items>
+      <li class="prices__row" data-site-motion="lather" data-site-enter="90%"><h3 class="m-text-5">Hand wash</h3><p class="m-text">Snow foam, the two-bucket wash, wheels and tyres, dried by hand.</p><span class="m-badge">40 min</span><data class="prices__price" value="22" data-small="£18" data-family="£22" data-large="£28">£22</data></li>
+      <li class="prices__row" data-site-motion="lather" data-site-enter="90%"><h3 class="m-text-5">Wash &amp; vac</h3><p class="m-text">The hand wash, plus a full vacuum, inside glass and a wipe of the dash.</p><span class="m-badge">1 hour</span><data class="prices__price" value="34" data-small="£28" data-family="£34" data-large="£42">£34</data></li>
+      <li class="prices__row" data-site-motion="lather" data-site-enter="90%"><h3 class="m-text-5">Mini valet</h3><p class="m-text">Wash &amp; vac, plus door shuts, dressed trims, tyre shine and shampooed mats.</p><span class="m-badge">1½ hours</span><data class="prices__price" value="55" data-small="£45" data-family="£55" data-large="£65">£55</data></li>
+      <li class="prices__row" data-site-motion="lather" data-site-enter="90%"><h3 class="m-text-5">Full valet</h3><p class="m-text">Inside and out: seats shampooed or leather fed, headlining cleaned, vents steamed.</p><span class="m-badge">4–5 hours</span><data class="prices__price" value="130" data-small="£110" data-family="£130" data-large="£155">£130</data></li>
+      <li class="prices__row" data-site-motion="lather" data-site-enter="90%"><h3 class="m-text-5">Pet hair removal</h3><p class="m-text">Added to any valet: rubber brushes and a slow vacuum through every seat and boot liner.</p><span class="m-badge">+30 min</span><data class="prices__price" value="20" data-small="£15" data-family="£20" data-large="£25">£20</data></li>
+      <li class="prices__row" data-site-motion="lather" data-site-enter="90%"><h3 class="m-text-5">Engine bay</h3><p class="m-text">Covered electrics, a gentle degrease, a careful rinse and a dressing for the plastics.</p><span class="m-badge">45 min</span><data class="prices__price" value="30" data-small="£25" data-family="£30" data-large="£35">£30</data></li>
     </ul>
     <p class="prices__note m-text-4">Card or cash, paid when you collect. Booked cars go first; walk-ins until 4pm when a bay is free.</p>
   </div>
 </section>
 <!-- interiors: a heading with a booking button held on the left while five interior photos slide across from the right (animation: scene:inside) -->
-<section id="inside" class="l-foam" data-8b-section="interiors" aria-labelledby="inside-title">
+<section id="inside" class="l-foam" data-site-section="interiors" aria-labelledby="inside-title">
   <div class="inside__stage">
     <div class="inside__head">
       <h2 class="m-text-3" id="inside-title">Inside, too</h2>
       <p class="m-text-6">Valets happen in the covered bay, seat by seat and seam by seam. Your car comes back smelling of nothing at all.</p>
       <a class="m-btn" href="#book"><span class="m-btn__label">Book a valet</span><svg class="m-btn__icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"/></svg></a>
     </div>
-    <div class="inside__rail" data-8b-box="inside-rail@section">
-      <ul class="inside__track" data-8b-items data-8b-box="inside-track@section">
+    <div class="inside__rail" data-site-box="inside-rail@section">
+      <ul class="inside__track" data-site-items data-site-box="inside-track@section">
         <li class="inside__card"><figure class="m-frame"><img src="https://images.unsplash.com/photo-1771491237209-b89bc7290588?ixid=M3w0Mzc5fDB8MXxzZWFyY2h8N3x8Y2FyJTIwaW50ZXJpb3IlMjBjbGVhbmluZ3xlbnwxfDB8fHwxNzkxNTcwMzczfDA&amp;ixlib=rb-4.1.0&amp;auto=format&amp;fit=crop&amp;w=1260&amp;q=60" alt="A detailing brush working dust out of a dashboard" width="1600" height="900" loading="lazy"></figure><h3 class="m-text-5">Dash and trims</h3><p class="m-text">Brushed into every seam, vents steamed, plastics left matt rather than greasy.</p></li>
         <li class="inside__card"><figure class="m-frame"><img src="https://images.unsplash.com/photo-1746079074522-2b14240d932c?ixid=M3w0Mzc5fDB8MXxzZWFyY2h8NXx8Y2FyJTIwc2VhdCUyMGNsZWFuaW5nJTIwdXBob2xzdGVyeXxlbnwxfDB8fHwxNzkxNTcwNTA4fDA&amp;ixlib=rb-4.1.0&amp;auto=format&amp;fit=crop&amp;w=1060&amp;q=60" alt="A valeter cleaning a front seat from the open door" width="1600" height="1067" loading="lazy"></figure><h3 class="m-text-5">Front seats</h3><p class="m-text">Fabric shampooed and extracted; leather cleaned, then fed so it doesn't crack.</p></li>
         <li class="inside__card"><figure class="m-frame"><img src="https://images.unsplash.com/photo-1789122848497-1538bd70d8ca?ixid=M3w0Mzc5fDB8MXxzZWFyY2h8OHx8Y2FyJTIwaW50ZXJpb3IlMjBjbGVhbmluZ3xlbnwxfDB8fHwxNzkxNTcwMzczfDA&amp;ixlib=rb-4.1.0&amp;auto=format&amp;fit=crop&amp;w=1060&amp;q=60" alt="A gloved hand with a spray bottle beside a door card" width="1600" height="1067" loading="lazy"></figure><h3 class="m-text-5">Glass and door cards</h3><p class="m-text">Streak-free inside glass, door pockets emptied, handles and switches wiped.</p></li>
@@ -827,12 +820,12 @@ html { --ease-power1-inout: linear(0, 0.0019 3.1%, 0.0077 6.2%, 0.0173 9.3%, 0.0
   </div>
 </section>
 <!-- protection: four coats of paint protection with prices from, beside two overlapping photos (animation: scene:protect) -->
-<section id="protect" class="l-foam" data-8b-section="protection" aria-labelledby="protect-title">
+<section id="protect" class="l-foam" data-site-section="protection" aria-labelledby="protect-title">
   <div class="l-wrap protect__inner">
     <div class="protect__copy">
       <h2 class="m-text-3" id="protect-title">Gloss that lasts the winter</h2>
       <p class="m-text-6">Salted roads and bird lime eat through a plain wash in weeks. Each coat below builds on the one before it; most cars need two.</p>
-      <ol class="protect__coats" data-8b-items data-8b-fixed="4">
+      <ol class="protect__coats" data-site-items data-site-fixed="4">
         <li class="protect__coat"><h3 class="m-text-5">Decontamination</h3><span class="m-text-4">from £60</span><p class="m-text">Iron fallout remover and a clay bar lift what washing leaves bonded to the paint.</p></li>
         <li class="protect__coat"><h3 class="m-text-5">Machine polish</h3><span class="m-text-4">from £180</span><p class="m-text">A dual-action polish takes out light swirls and haze and brings the colour back.</p></li>
         <li class="protect__coat"><h3 class="m-text-5">Sealant</h3><span class="m-text-4">from £45</span><p class="m-text">A polymer layer that beads water and keeps the shine for six months.</p></li>
@@ -841,40 +834,40 @@ html { --ease-power1-inout: linear(0, 0.0019 3.1%, 0.0077 6.2%, 0.0173 9.3%, 0.0
       <a class="m-btn-2" href="#book"><span class="m-btn__label">Ask about protection</span><svg class="m-btn__icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"/></svg></a>
     </div>
     <div class="protect__photos">
-      <figure class="protect__photo protect__photo--a m-frame" data-8b-motion="sheen" data-8b-enter="90%"><img src="https://images.unsplash.com/photo-1744502786515-1a7166ff3f16?ixid=M3w0Mzc5fDB8MXxzZWFyY2h8N3x8d2F0ZXIlMjBiZWFkaW5nJTIwY2FyJTIwcGFpbnR8ZW58MXwwfHx8MTc5MTU3MDM3OHww&amp;ixlib=rb-4.1.0&amp;auto=format&amp;fit=crop&amp;w=850&amp;q=60" alt="Raindrops beading on a glossy blue bonnet" width="1600" height="1068" loading="lazy"><span class="sheen" aria-hidden="true"></span></figure>
-      <figure class="protect__photo protect__photo--b m-frame" data-8b-motion="sheen" data-8b-enter="90%"><img src="https://images.unsplash.com/photo-1658244500543-47f32dc51dc2?ixid=M3w0Mzc5fDB8MXxzZWFyY2h8Mnx8Y2FyJTIwcG9saXNoaW5nJTIwZGV0YWlsaW5nfGVufDF8MHx8fDE3OTE1NzAzNzZ8MA&amp;ixlib=rb-4.1.0&amp;auto=format&amp;fit=crop&amp;w=640&amp;q=60" alt="A machine polisher working on a black car's bodywork" width="1600" height="1067" loading="lazy"><span class="sheen" aria-hidden="true"></span></figure>
+      <figure class="protect__photo protect__photo--a m-frame" data-site-motion="sheen" data-site-enter="90%"><img src="https://images.unsplash.com/photo-1744502786515-1a7166ff3f16?ixid=M3w0Mzc5fDB8MXxzZWFyY2h8N3x8d2F0ZXIlMjBiZWFkaW5nJTIwY2FyJTIwcGFpbnR8ZW58MXwwfHx8MTc5MTU3MDM3OHww&amp;ixlib=rb-4.1.0&amp;auto=format&amp;fit=crop&amp;w=850&amp;q=60" alt="Raindrops beading on a glossy blue bonnet" width="1600" height="1068" loading="lazy"><span class="sheen" aria-hidden="true"></span></figure>
+      <figure class="protect__photo protect__photo--b m-frame" data-site-motion="sheen" data-site-enter="90%"><img src="https://images.unsplash.com/photo-1658244500543-47f32dc51dc2?ixid=M3w0Mzc5fDB8MXxzZWFyY2h8Mnx8Y2FyJTIwcG9saXNoaW5nJTIwZGV0YWlsaW5nfGVufDF8MHx8fDE3OTE1NzAzNzZ8MA&amp;ixlib=rb-4.1.0&amp;auto=format&amp;fit=crop&amp;w=640&amp;q=60" alt="A machine polisher working on a black car's bodywork" width="1600" height="1067" loading="lazy"><span class="sheen" aria-hidden="true"></span></figure>
     </div>
   </div>
 </section>
 <!-- crew: four team portraits with names, roles and one line each -->
-<section id="crew" class="l-foam" data-8b-section="crew" aria-labelledby="crew-title">
+<section id="crew" class="l-foam" data-site-section="crew" aria-labelledby="crew-title">
   <div class="l-wrap">
-    <div class="crew__head" data-8b-motion="lather" data-8b-enter="90%">
+    <div class="crew__head" data-site-motion="lather" data-site-enter="90%">
       <h2 class="m-text-3" id="crew-title">The people with the mitts</h2>
       <p class="m-text-6">Four of us, two bays and one rule about buckets.</p>
     </div>
-    <ul class="crew__line" data-8b-items>
-      <li class="crew__person" data-8b-motion="lather sheen" data-8b-enter="90%"><figure class="m-frame"><img src="https://images.unsplash.com/photo-1694552410572-c059b6be7daa?ixid=M3w0Mzc5fDB8MXxzZWFyY2h8NHx8Y2FyJTIwZGV0YWlsZXIlMjBwb3J0cmFpdHxlbnwxfDF8fHwxNzkxNTcwNDAyfDA&amp;ixlib=rb-4.1.0&amp;auto=format&amp;fit=crop&amp;w=280&amp;q=60" alt="Kemi, sitting in front of a freshly washed black car" width="1067" height="1600" loading="lazy"><span class="sheen" aria-hidden="true"></span></figure><h3 class="m-text-5">Kemi Adeyemi</h3><p class="crew__role m-text-4">Runs the bay</p><p class="m-text">Checks every car before it leaves and has never once let a brush near one.</p></li>
-      <li class="crew__person" data-8b-motion="lather sheen" data-8b-enter="90%"><figure class="m-frame"><img src="https://images.unsplash.com/photo-1717229773894-8e7c04aac950?ixid=M3w0Mzc5fDB8MXxzZWFyY2h8NXx8bWVjaGFuaWMlMjBwb3J0cmFpdCUyMHNtaWxpbmd8ZW58MXwxfHx8MTc5MTU3MDQwM3ww&amp;ixlib=rb-4.1.0&amp;auto=format&amp;fit=crop&amp;w=320&amp;q=60" alt="Joel, smiling in the workshop in a green T-shirt" width="1067" height="1600" loading="lazy"><span class="sheen" aria-hidden="true"></span></figure><h3 class="m-text-5">Joel Hart</h3><p class="crew__role m-text-4">Wheels and arches</p><p class="m-text">Eleven years of brake dust. Owns more wheel brushes than shoes.</p></li>
-      <li class="crew__person" data-8b-motion="lather sheen" data-8b-enter="90%"><figure class="m-frame"><img src="https://images.unsplash.com/photo-1731960745314-e12045ee74a5?ixid=M3w0Mzc5fDB8MXxzZWFyY2h8Nnx8bWVjaGFuaWMlMjBwb3J0cmFpdCUyMHNtaWxpbmd8ZW58MXwxfHx8MTc5MTU3MDQwM3ww&amp;ixlib=rb-4.1.0&amp;auto=format&amp;fit=crop&amp;w=280&amp;q=60" alt="Ray, smiling in a green shirt and a cap" width="1129" height="1600" loading="lazy"><span class="sheen" aria-hidden="true"></span></figure><h3 class="m-text-5">Ray Tran</h3><p class="crew__role m-text-4">Interiors</p><p class="m-text">Shampoos seats, steams vents and finds the earring you lost in 2019.</p></li>
-      <li class="crew__person" data-8b-motion="lather sheen" data-8b-enter="90%"><figure class="m-frame"><img src="https://images.unsplash.com/photo-1632823639409-ce060d5a54cc?ixid=M3w0Mzc5fDB8MXxzZWFyY2h8Nnx8Y2FyJTIwZGV0YWlsZXIlMjBwb3J0cmFpdHxlbnwxfDF8fHwxNzkxNTcwNDAyfDA&amp;ixlib=rb-4.1.0&amp;auto=format&amp;fit=crop&amp;w=300&amp;q=60" alt="Sami working on a car's headlight with a polishing pad" width="1067" height="1600" loading="lazy"><span class="sheen" aria-hidden="true"></span></figure><h3 class="m-text-5">Sami Kaya</h3><p class="crew__role m-text-4">Polish and ceramic</p><p class="m-text">The quiet one with the machine polisher and the inspection lamp.</p></li>
+    <ul class="crew__line" data-site-items>
+      <li class="crew__person" data-site-motion="lather sheen" data-site-enter="90%"><figure class="m-frame"><img src="https://images.unsplash.com/photo-1694552410572-c059b6be7daa?ixid=M3w0Mzc5fDB8MXxzZWFyY2h8NHx8Y2FyJTIwZGV0YWlsZXIlMjBwb3J0cmFpdHxlbnwxfDF8fHwxNzkxNTcwNDAyfDA&amp;ixlib=rb-4.1.0&amp;auto=format&amp;fit=crop&amp;w=280&amp;q=60" alt="Kemi, sitting in front of a freshly washed black car" width="1067" height="1600" loading="lazy"><span class="sheen" aria-hidden="true"></span></figure><h3 class="m-text-5">Kemi Adeyemi</h3><p class="crew__role m-text-4">Runs the bay</p><p class="m-text">Checks every car before it leaves and has never once let a brush near one.</p></li>
+      <li class="crew__person" data-site-motion="lather sheen" data-site-enter="90%"><figure class="m-frame"><img src="https://images.unsplash.com/photo-1717229773894-8e7c04aac950?ixid=M3w0Mzc5fDB8MXxzZWFyY2h8NXx8bWVjaGFuaWMlMjBwb3J0cmFpdCUyMHNtaWxpbmd8ZW58MXwxfHx8MTc5MTU3MDQwM3ww&amp;ixlib=rb-4.1.0&amp;auto=format&amp;fit=crop&amp;w=320&amp;q=60" alt="Joel, smiling in the workshop in a green T-shirt" width="1067" height="1600" loading="lazy"><span class="sheen" aria-hidden="true"></span></figure><h3 class="m-text-5">Joel Hart</h3><p class="crew__role m-text-4">Wheels and arches</p><p class="m-text">Eleven years of brake dust. Owns more wheel brushes than shoes.</p></li>
+      <li class="crew__person" data-site-motion="lather sheen" data-site-enter="90%"><figure class="m-frame"><img src="https://images.unsplash.com/photo-1731960745314-e12045ee74a5?ixid=M3w0Mzc5fDB8MXxzZWFyY2h8Nnx8bWVjaGFuaWMlMjBwb3J0cmFpdCUyMHNtaWxpbmd8ZW58MXwxfHx8MTc5MTU3MDQwM3ww&amp;ixlib=rb-4.1.0&amp;auto=format&amp;fit=crop&amp;w=280&amp;q=60" alt="Ray, smiling in a green shirt and a cap" width="1129" height="1600" loading="lazy"><span class="sheen" aria-hidden="true"></span></figure><h3 class="m-text-5">Ray Tran</h3><p class="crew__role m-text-4">Interiors</p><p class="m-text">Shampoos seats, steams vents and finds the earring you lost in 2019.</p></li>
+      <li class="crew__person" data-site-motion="lather sheen" data-site-enter="90%"><figure class="m-frame"><img src="https://images.unsplash.com/photo-1632823639409-ce060d5a54cc?ixid=M3w0Mzc5fDB8MXxzZWFyY2h8Nnx8Y2FyJTIwZGV0YWlsZXIlMjBwb3J0cmFpdHxlbnwxfDF8fHwxNzkxNTcwNDAyfDA&amp;ixlib=rb-4.1.0&amp;auto=format&amp;fit=crop&amp;w=300&amp;q=60" alt="Sami working on a car's headlight with a polishing pad" width="1067" height="1600" loading="lazy"><span class="sheen" aria-hidden="true"></span></figure><h3 class="m-text-5">Sami Kaya</h3><p class="crew__role m-text-4">Polish and ceramic</p><p class="m-text">The quiet one with the machine polisher and the inspection lamp.</p></li>
     </ul>
   </div>
 </section>
 <!-- reviews: a rating line and eight review cards in two rows sliding in opposite directions (animation: scene:reviews) -->
-<section id="reviews" class="l-foam" data-8b-section="reviews" aria-labelledby="reviews-title">
+<section id="reviews" class="l-foam" data-site-section="reviews" aria-labelledby="reviews-title">
   <div class="l-wrap reviews__head">
     <h2 class="m-text-3" id="reviews-title">What Sheffield says</h2>
     <p class="m-text-6">Rated <b>4.9 out of 5</b> across more than 640 Google reviews, most of them from people who came back.</p>
   </div>
   <div class="reviews__rows">
-    <ul class="reviews__row" data-8b-items>
+    <ul class="reviews__row" data-site-items>
       <li class="reviews__card m-surface"><blockquote><p>Dropped the Golf off after a week in the Peak District and got back a car I didn't recognise.</p></blockquote><footer class="m-text-4"><b>Hannah P.</b><span>Volkswagen Golf</span></footer></li>
       <li class="reviews__card m-surface"><blockquote><p>Two years of dog in the boot. No smell, no hair. I don't know how.</p></blockquote><footer class="m-text-4"><b>Marcus D.</b><span>Skoda Octavia estate</span></footer></li>
       <li class="reviews__card m-surface"><blockquote><p>They really do use two buckets. I watched. Not one new swirl on black paint since.</p></blockquote><footer class="m-text-4"><b>Priya S.</b><span>BMW 3 Series</span></footer></li>
       <li class="reviews__card m-surface"><blockquote><p>Same-day slot on a Tuesday, waited with a coffee, done in forty minutes. Proper job.</p></blockquote><footer class="m-text-4"><b>Tom W.</b><span>Ford Transit Custom</span></footer></li>
     </ul>
-    <ul class="reviews__row" data-8b-items>
+    <ul class="reviews__row" data-site-items>
       <li class="reviews__card m-surface"><blockquote><p>Ceramic coat in November and the salt just slides off. Worth every penny.</p></blockquote><footer class="m-text-4"><b>Ellie R.</b><span>Mazda MX-5</span></footer></li>
       <li class="reviews__card m-surface"><blockquote><p>Kemi talked me out of a polish I didn't need. That's why I keep coming back.</p></blockquote><footer class="m-text-4"><b>Graham B.</b><span>Volvo XC60</span></footer></li>
       <li class="reviews__card m-surface"><blockquote><p>Got the kids' juice out of the back seats. I had honestly given up on them.</p></blockquote><footer class="m-text-4"><b>Sophie L.</b><span>Kia Sportage</span></footer></li>
@@ -883,14 +876,14 @@ html { --ease-power1-inout: linear(0, 0.0019 3.1%, 0.0077 6.2%, 0.0173 9.3%, 0.0
   </div>
 </section>
 <!-- membership: yellow disc that grows into the ground behind the Wash Club offer: price, four perks and two buttons (animation: scene:club) -->
-<section id="club" class="l-foam" data-8b-section="membership" aria-labelledby="club-title">
+<section id="club" class="l-foam" data-site-section="membership" aria-labelledby="club-title">
   <div class="club__ground" aria-hidden="true">
     <svg class="club__disc" viewBox="0 0 200 200"><path d="M100.0 20.0 A19.2 19.2 0 0 1 134.7 27.9 A19.2 19.2 0 0 1 162.5 50.1 A19.2 19.2 0 0 1 178.0 82.2 A19.2 19.2 0 0 1 178.0 117.8 A19.2 19.2 0 0 1 162.5 149.9 A19.2 19.2 0 0 1 134.7 172.1 A19.2 19.2 0 0 1 100.0 180.0 A19.2 19.2 0 0 1 65.3 172.1 A19.2 19.2 0 0 1 37.5 149.9 A19.2 19.2 0 0 1 22.0 117.8 A19.2 19.2 0 0 1 22.0 82.2 A19.2 19.2 0 0 1 37.5 50.1 A19.2 19.2 0 0 1 65.3 27.9 A19.2 19.2 0 0 1 100.0 20.0Z"/></svg>
   </div>
   <div class="l-wrap club__inner">
     <h2 class="m-text-3" id="club-title">The Wash Club</h2>
     <p class="club__price"><span class="club__amount">£34</span><span class="m-text-4">a month, cancel any month</span></p>
-    <ul class="club__perks" data-8b-items>
+    <ul class="club__perks" data-site-items>
       <li>Two hand washes every month</li>
       <li>First pick of Saturday slots</li>
       <li>10% off every valet and coat</li>
@@ -904,23 +897,23 @@ html { --ease-power1-inout: linear(0, 0.0019 3.1%, 0.0077 6.2%, 0.0173 9.3%, 0.0
   </div>
 </section>
 <!-- faq: five questions and answers (native <details>) -->
-<section id="faq" class="l-foam" data-8b-section="faq" aria-labelledby="faq-title">
+<section id="faq" class="l-foam" data-site-section="faq" aria-labelledby="faq-title">
   <div class="l-wrap faq__inner">
-    <div class="faq__head" data-8b-motion="lather" data-8b-enter="90%">
+    <div class="faq__head" data-site-motion="lather" data-site-enter="90%">
       <h2 class="m-text-3" id="faq-title">Before you come</h2>
-      <p class="m-text-6">Rather ask a person? Call the bay on <a data-8b-placeholder="phone" class="m-link" href="tel:+441140000000">0114 000 0000</a>.</p>
+      <p class="m-text-6">Rather ask a person? Call the bay on <a data-site-placeholder="phone" class="m-link" href="tel:+441140000000">0114 000 0000</a>.</p>
     </div>
-    <div class="faq__list" data-8b-items>
-      <details class="faq__item" data-8b-motion="lather" data-8b-enter="90%"><summary><span class="m-text-5">Do I need to book?</span></summary><p class="m-text">Washes take walk-ins until 4pm when a bay is free, but booked cars go first. Valets and protection are by booking only.</p></details>
-      <details class="faq__item" data-8b-motion="lather" data-8b-enter="90%"><summary><span class="m-text-5">Can I wait while you wash?</span></summary><p class="m-text">Yes. There's a warm room with coffee and Wi-Fi. For anything longer than a mini valet we'll text you when the car is ready.</p></details>
-      <details class="faq__item" data-8b-motion="lather" data-8b-enter="90%"><summary><span class="m-text-5">Do you pressure-wash the paint?</span></summary><p class="m-text">Only for the pre-rinse, at low pressure and a safe distance. Anything that touches the paint is a mitt or a towel.</p></details>
-      <details class="faq__item" data-8b-motion="lather" data-8b-enter="90%"><summary><span class="m-text-5">Can you do vans and campers?</span></summary><p class="m-text">Anything up to 2.9 metres tall fits the covered bay. Taller than that, call us and we'll wash it in the yard.</p></details>
-      <details class="faq__item" data-8b-motion="lather" data-8b-enter="90%"><summary><span class="m-text-5">What if it rains on the way home?</span></summary><p class="m-text">Rain beads off a clean, sealed car. If something we missed shows up in daylight, bring it back within 48 hours and we'll redo it free.</p></details>
+    <div class="faq__list" data-site-items>
+      <details class="faq__item" data-site-motion="lather" data-site-enter="90%"><summary><span class="m-text-5">Do I need to book?</span></summary><p class="m-text">Washes take walk-ins until 4pm when a bay is free, but booked cars go first. Valets and protection are by booking only.</p></details>
+      <details class="faq__item" data-site-motion="lather" data-site-enter="90%"><summary><span class="m-text-5">Can I wait while you wash?</span></summary><p class="m-text">Yes. There's a warm room with coffee and Wi-Fi. For anything longer than a mini valet we'll text you when the car is ready.</p></details>
+      <details class="faq__item" data-site-motion="lather" data-site-enter="90%"><summary><span class="m-text-5">Do you pressure-wash the paint?</span></summary><p class="m-text">Only for the pre-rinse, at low pressure and a safe distance. Anything that touches the paint is a mitt or a towel.</p></details>
+      <details class="faq__item" data-site-motion="lather" data-site-enter="90%"><summary><span class="m-text-5">Can you do vans and campers?</span></summary><p class="m-text">Anything up to 2.9 metres tall fits the covered bay. Taller than that, call us and we'll wash it in the yard.</p></details>
+      <details class="faq__item" data-site-motion="lather" data-site-enter="90%"><summary><span class="m-text-5">What if it rains on the way home?</span></summary><p class="m-text">Rain beads off a clean, sealed car. If something we missed shows up in daylight, bring it back within 48 hours and we'll redo it free.</p></details>
     </div>
   </div>
 </section>
 <!-- booking: violet booking ground with drifting bubbles, the address, hours and contacts, and a booking form (animation: scene:book) -->
-<section id="book" class="l-foam" data-8b-section="booking" aria-labelledby="book-title">
+<section id="book" class="l-foam" data-site-section="booking" aria-labelledby="book-title">
   <div class="book__bubbles" aria-hidden="true">
     <div class="book__layer"><i style="--x:6%;--y:12%;--s:120px"></i><i style="--x:44%;--y:70%;--s:60px"></i><i style="--x:88%;--y:28%;--s:90px"></i><i style="--x:70%;--y:88%;--s:140px"></i></div>
     <div class="book__layer"><i style="--x:30%;--y:8%;--s:18px"></i><i style="--x:92%;--y:62%;--s:26px"></i><i style="--x:12%;--y:76%;--s:14px"></i><i style="--x:58%;--y:40%;--s:20px"></i></div>
@@ -933,11 +926,11 @@ html { --ease-power1-inout: linear(0, 0.0019 3.1%, 0.0077 6.2%, 0.0173 9.3%, 0.0
       <dl class="book__facts">
         <div><dt class="m-text-4">Find us</dt><dd class="m-text">Unit 1, Example Yard<br>Sheffield S1 0ZZ</dd></div>
         <div><dt class="m-text-4">Open</dt><dd class="m-text">Mon–Sat 8:00–18:00<br>Sun 9:00–16:00</dd></div>
-        <div><dt class="m-text-4">Call</dt><dd class="m-text"><a data-8b-placeholder="phone" class="m-link" href="tel:+441140000000">0114 000 0000</a></dd></div>
-        <div><dt class="m-text-4">Email</dt><dd class="m-text"><a data-8b-placeholder="email" class="m-link" href="mailto:bay@two-buckets.example">bay@two-buckets.example</a></dd></div>
+        <div><dt class="m-text-4">Call</dt><dd class="m-text"><a data-site-placeholder="phone" class="m-link" href="tel:+441140000000">0114 000 0000</a></dd></div>
+        <div><dt class="m-text-4">Email</dt><dd class="m-text"><a data-site-placeholder="email" class="m-link" href="mailto:bay@two-buckets.example">bay@two-buckets.example</a></dd></div>
       </dl>
     </div>
-    <form data-8b-placeholder="form" class="book__form m-surface" action="#" method="post" data-done="Thanks, we'll text you within the hour to confirm your slot." data-missing="Please add your name and a mobile number so we can confirm.">
+    <form data-site-placeholder="form" class="book__form m-surface" action="#" method="post" data-done="Thanks, we'll text you within the hour to confirm your slot." data-missing="Please add your name and a mobile number so we can confirm.">
       <h3 class="m-text-5">Tell us about the car</h3>
       <label class="m-field"><span class="m-field__label">Name</span><input class="m-field__control" name="name" type="text" autocomplete="name" required></label>
       <label class="m-field"><span class="m-field__label">Mobile</span><input class="m-field__control" name="mobile" type="tel" autocomplete="tel" required></label>
@@ -954,15 +947,15 @@ html { --ease-power1-inout: linear(0, 0.0019 3.1%, 0.0077 6.2%, 0.0173 9.3%, 0.0
 </section>
 </main>
 <!-- footer: wordmark with a line, section links, address and phone, social links and the copyright line -->
-<footer id="footer" class="l-foam" data-8b-section="footer">
+<footer id="footer" class="l-foam" data-site-section="footer">
   <div class="l-wrap footer__inner">
-    <div class="footer__brand" data-8b-motion="lather" data-8b-enter="90%">
+    <div class="footer__brand" data-site-motion="lather" data-site-enter="90%">
       <a class="footer__logo" href="#wash"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0C13 7 17 11 24 12C17 13 13 17 12 24C11 17 7 13 0 12C7 11 11 7 12 0Z"/></svg><span>Two Buckets</span></a>
       <p class="m-text">Hand car washing and valeting in Kelham Island, Sheffield. Two buckets for every car since 2014.</p>
     </div>
-    <nav class="footer__col" aria-label="Footer" data-8b-motion="lather" data-8b-enter="90%">
+    <nav class="footer__col" aria-label="Footer" data-site-motion="lather" data-site-enter="90%">
       <p class="m-text-4">On this page</p>
-      <ul data-8b-items>
+      <ul data-site-items>
         <li><a class="m-link" href="#method">How we wash</a></li>
         <li><a class="m-link" href="#prices">Wash menu</a></li>
         <li><a class="m-link" href="#inside">Interiors</a></li>
@@ -970,31 +963,31 @@ html { --ease-power1-inout: linear(0, 0.0019 3.1%, 0.0077 6.2%, 0.0173 9.3%, 0.0
         <li><a class="m-link" href="#club">Wash Club</a></li>
       </ul>
     </nav>
-    <div class="footer__col" data-8b-motion="lather" data-8b-enter="90%">
+    <div class="footer__col" data-site-motion="lather" data-site-enter="90%">
       <p class="m-text-4">Visit</p>
       <p class="m-text">Unit 1, Example Yard<br>Sheffield S1 0ZZ</p>
-      <p class="m-text"><a data-8b-placeholder="phone" class="m-link" href="tel:+441140000000">0114 000 0000</a></p>
+      <p class="m-text"><a data-site-placeholder="phone" class="m-link" href="tel:+441140000000">0114 000 0000</a></p>
     </div>
-    <div class="footer__col" data-8b-motion="lather" data-8b-enter="90%">
+    <div class="footer__col" data-site-motion="lather" data-site-enter="90%">
       <p class="m-text-4">Follow the bay</p>
-      <ul data-8b-items>
-        <li><a data-8b-placeholder="social" class="m-link" href="https://www.instagram.com/">Instagram</a></li>
-        <li><a data-8b-placeholder="social" class="m-link" href="https://www.facebook.com/">Facebook</a></li>
+      <ul data-site-items>
+        <li><a data-site-placeholder="social" class="m-link" href="https://www.instagram.com/">Instagram</a></li>
+        <li><a data-site-placeholder="social" class="m-link" href="https://www.facebook.com/">Facebook</a></li>
       </ul>
     </div>
-    <p class="footer__legal m-text-4">© 2026 Two Buckets Hand Car Wash Ltd · Registered in England and Wales · Design: <a href="https://8b.com/" style="color:inherit" data-8b-credit>8B</a></p>
+    <p class="footer__legal m-text-4">© 2026 Two Buckets Hand Car Wash Ltd · Registered in England and Wales</p>
   </div>
 </footer>
 
 
-<script data-8b-part="8b">
+<script data-site-part="8b">
 (() => {
 const root = document.documentElement;
 const live = matchMedia('(prefers-reduced-motion: no-preference)').matches
 && CSS.supports('animation-timeline: view()') && CSS.supports('order: sibling-index()');
 const ready = fn => document.readyState === 'loading' ? document.addEventListener('DOMContentLoaded', fn, { once: true }) : fn();
 const sheet = css => { const s = new CSSStyleSheet(); s.replaceSync(css); document.adoptedStyleSheets = [...document.adoptedStyleSheets, s]; };
-const guard = (name, fn) => { try { fn(); } catch (error) { console.error(`[8b] ${name} failed`, error); } };
+const guard = (name, fn) => { try { fn(); } catch (error) { console.error(`[site] ${name} failed`, error); } };
 const measures = new Set();
 let queued = false;
 const measure = fn => { measures.add(fn); guard('measure', fn); };
@@ -1009,17 +1002,17 @@ let settled;
 window.motionReady = new Promise(resolve => { settled = resolve; });
 
 ready(() => {
-if (live) guard('copies', () => document.querySelectorAll('[data-8b-copies]').forEach(element => {
-const [count, mode] = element.getAttribute('data-8b-copies').trim().split(/\s+/);
+if (live) guard('copies', () => document.querySelectorAll('[data-site-copies]').forEach(element => {
+const [count, mode] = element.getAttribute('data-site-copies').trim().split(/\s+/);
 const n = Math.max(0, parseInt(count, 10) || 0);
 const sources = mode === 'children' ? [...element.children] : [element];
 const clean = copy => {
-copy.removeAttribute('data-8b-copies');
+copy.removeAttribute('data-site-copies');
 copy.setAttribute('aria-hidden', 'true');
 copy.setAttribute('inert', '');
 copy.classList.add('is-copy');
 [copy, ...copy.querySelectorAll('[id]')].forEach(node => node.removeAttribute('id'));
-[copy, ...copy.querySelectorAll('[data-8b-box]')].forEach(node => node.removeAttribute('data-8b-box'));
+[copy, ...copy.querySelectorAll('[data-site-box]')].forEach(node => node.removeAttribute('data-site-box'));
 copy.querySelectorAll('img').forEach(img => { img.alt = ''; img.removeAttribute('fetchpriority'); });
 if (copy.tagName === 'IMG') { copy.alt = ''; copy.removeAttribute('fetchpriority'); }
 };
@@ -1037,15 +1030,15 @@ document.fonts.ready.then(remeasure);
 addEventListener('load', remeasure);
 
 guard('box', () => {
-const boxes = [...document.querySelectorAll('[data-8b-box]')];
+const boxes = [...document.querySelectorAll('[data-site-box]')];
 measure(() => {
 const writes = [[root, '--doc-h', root.scrollHeight + 'px']], bases = new Map();
 for (const element of boxes) {
-const section = element.closest('[data-8b-section]') || root;
+const section = element.closest('[data-site-section]') || root;
 if (!bases.has(section)) bases.set(section, box(section));
 const own = box(element), base = bases.get(section);
 const values = { x: own.x - base.x, y: own.y - base.y, px: own.x, py: own.y, w: own.w, h: own.h, cw: element.clientWidth, ch: element.clientHeight, sw: element.scrollWidth, sh: element.scrollHeight };
-for (const token of element.getAttribute('data-8b-box').trim().split(/\s+/)) {
+for (const token of element.getAttribute('data-site-box').trim().split(/\s+/)) {
 const [name, where] = token.split('@');
 const target = where === 'section' ? section : where === 'html' ? root : element;
 for (const [key, value] of Object.entries(values)) {
@@ -1085,8 +1078,8 @@ if (!running) { running = true; last = performance.now(); requestAnimationFrame(
 });
 
 if (live) guard('enter', () => {
-const at = element => { const own = parseFloat(element.getAttribute('data-8b-enter')); return own >= 0 && own <= 100 ? own / 100 : 0.88; };
-let pending = [...document.querySelectorAll('[data-8b-motion]')].map(element => ({ element, y: 0, at: at(element), back: /\btoggle\b/.test(element.getAttribute('data-8b-enter')) }));
+const at = element => { const own = parseFloat(element.getAttribute('data-site-enter')); return own >= 0 && own <= 100 ? own / 100 : 0.88; };
+let pending = [...document.querySelectorAll('[data-site-motion]')].map(element => ({ element, y: 0, at: at(element), back: /\btoggle\b/.test(element.getAttribute('data-site-enter')) }));
 let checking = false;
 const check = () => {
 checking = false;
@@ -1098,11 +1091,11 @@ addEventListener('scroll', queue, { passive: true });
 });
 
 if (live) guard('split', () => {
-sheet('[data-8b-split=lines]>.line{display:block;overflow:clip;padding-block:.12em;margin-block:-.12em}[data-8b-split=lines]>.line:not(:last-child){margin-bottom:0}[data-8b-split=lines]>.line+.line{margin-top:-.24em}.line+.line>.line__in{text-indent:0}:where(h1,h2,h3,h4,h5,h6,p,div,blockquote,figcaption,dd,dt):where([data-8b-split="lines"]:has(>.line)){display:flow-root}.line__in{display:block}.kit-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}');
+sheet('[data-site-split=lines]>.line{display:block;overflow:clip;padding-block:.12em;margin-block:-.12em}[data-site-split=lines]>.line:not(:last-child){margin-bottom:0}[data-site-split=lines]>.line+.line{margin-top:-.24em}.line+.line>.line__in{text-indent:0}:where(h1,h2,h3,h4,h5,h6,p,div,blockquote,figcaption,dd,dt):where([data-site-split="lines"]:has(>.line)){display:flow-root}.line__in{display:block}.kit-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}');
 const sources = new WeakMap(), widths = new WeakMap(), segmenter = new Intl.Segmenter(undefined, { granularity: 'grapheme' });
 const span = (className, text) => { const element = document.createElement('span'); element.className = className; if (text != null) element.textContent = text; return element; };
 const split = element => {
-const mode = element.getAttribute('data-8b-split'), again = sources.has(element);
+const mode = element.getAttribute('data-site-split'), again = sources.has(element);
 if (again) element.innerHTML = sources.get(element); else sources.set(element, element.innerHTML);
 const walker = document.createTreeWalker(element, NodeFilter.SHOW_TEXT), texts = [];
 while (walker.nextNode()) texts.push(walker.currentNode);
@@ -1149,22 +1142,22 @@ busy = true;
 setTimeout(() => { guard('split', () => split(element)); busy = false; drain(); }, 0);
 };
 const near = new IntersectionObserver(entries => entries.forEach(entry => { if (!entry.isIntersecting) return; near.unobserve(entry.target); pending.push(entry.target); drain(); }), { rootMargin: '100% 0px' });
-document.fonts.ready.then(() => document.querySelectorAll('[data-8b-split]').forEach(element => near.observe(element)));
-measures.add(() => document.querySelectorAll('[data-8b-split="lines"]').forEach(element => { if (sources.has(element) && widths.get(element) !== element.clientWidth) { pending.push(element); drain(); } }));
+document.fonts.ready.then(() => document.querySelectorAll('[data-site-split]').forEach(element => near.observe(element)));
+measures.add(() => document.querySelectorAll('[data-site-split="lines"]').forEach(element => { if (sources.has(element) && widths.get(element) !== element.clientWidth) { pending.push(element); drain(); } }));
 });
 
 if (live) guard('loops', () => {
-sheet('[data-8b-off],[data-8b-off]::before,[data-8b-off]::after{animation-play-state:paused!important}');
+sheet('[data-site-off],[data-site-off]::before,[data-site-off]::after{animation-play-state:paused!important}');
 const seen = new Set(), loops = new Map(), started = new Set();
 let looking = false;
 const watch = new IntersectionObserver(entries => {
 entries.forEach(entry => entry.isIntersecting ? seen.add(entry.target) : seen.delete(entry.target));
-loops.forEach((section, element) => element.toggleAttribute('data-8b-off', !seen.has(element) && !seen.has(section)));
+loops.forEach((section, element) => element.toggleAttribute('data-site-off', !seen.has(element) && !seen.has(section)));
 });
 const look = animations => animations.forEach(animation => {
 const element = animation.effect?.target;
 if (!element || loops.has(element) || animation.timeline !== document.timeline || animation.effect.getTiming().iterations !== Infinity) return;
-const section = element.closest('[data-8b-section],section,header,footer') || element;
+const section = element.closest('[data-site-section],section,header,footer') || element;
 loops.set(element, section); watch.observe(element); watch.observe(section);
 });
 look(document.getAnimations());
@@ -1175,10 +1168,10 @@ if (!looking) { looking = true; requestAnimationFrame(() => { looking = false; s
 }, true);
 });
 
-document.querySelectorAll('[data-8b-bar~="hide"]').forEach(bar => guard('bar', () => {
+document.querySelectorAll('[data-site-bar~="hide"]').forEach(bar => guard('bar', () => {
 let after = 0, last = scrollY, travel = 0, frame = 0;
 measure(() => {
-const value = (bar.getAttribute('data-8b-bar-after') || '0px').trim();
+const value = (bar.getAttribute('data-site-bar-after') || '0px').trim();
 if (/h$/.test(value)) after = parseFloat(value) * bar.offsetHeight;
 else if (/px$|^\d/.test(value)) after = parseFloat(value);
 else { const element = document.querySelector(value); after = element ? box(element).y + element.offsetHeight - bar.offsetHeight : 0; }
@@ -1187,14 +1180,14 @@ const update = () => {
 frame = 0;
 const y = scrollY, dy = y - last;
 last = y;
-if (y <= after || document.querySelector(':popover-open')) { bar.removeAttribute('data-8b-hidden'); travel = 0; return; }
+if (y <= after || document.querySelector(':popover-open')) { bar.removeAttribute('data-site-hidden'); travel = 0; return; }
 if (Math.sign(dy) !== Math.sign(travel)) travel = 0;
 travel += dy;
-if (travel > 6) bar.setAttribute('data-8b-hidden', '');
-else if (travel < -6) bar.removeAttribute('data-8b-hidden');
+if (travel > 6) bar.setAttribute('data-site-hidden', '');
+else if (travel < -6) bar.removeAttribute('data-site-hidden');
 };
 addEventListener('scroll', () => { if (!frame) frame = requestAnimationFrame(update); }, { passive: true });
-bar.addEventListener('focusin', () => bar.removeAttribute('data-8b-hidden'));
+bar.addEventListener('focusin', () => bar.removeAttribute('data-site-hidden'));
 update();
 }));
 
